@@ -50,7 +50,7 @@ Credentials for Jira Software Cloud, GitHub, OpenAI, Slack, and optionally Googl
 ## Related n8n templates from Intuz
 
 - [Summarize meeting transcripts with GPT-4o, Jira, Notion, Slack, and Sheets](https://github.com/Intuz-production/Automate-Meeting-Summaries)
-- [Auto-create GitHub PRs & JIRA updates from git commit commands (multi-repo)](https://github.com/Intuz-production/GitHub-PR-Automation)
+- [Auto-create GitHub PRs & JIRA updates from git commit commands (multi-repo)](https://github.com/Intuz-production/GitHub-PR-Jira-Automation-Multi-Repo)
 - [Triage legal conflict checks from Slack with GPT-4o-mini and Google Sheets](https://github.com/Intuz-production/Automate-Legal-Conflict-Checks)
 
 [See all of Intuz's free n8n templates](https://www.intuz.com/n8n-workflow-automation-templates/)
